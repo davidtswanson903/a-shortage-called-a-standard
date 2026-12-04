@@ -1,0 +1,83 @@
+response,venue,reason,quotation
+ssrn.aura,SSRN Electronic Journal,capacity,ssrn.aura-strained
+ssrn.aura,SSRN Electronic Journal,quality,ssrn.aura-filter
+ssrn.aura,SSRN Electronic Journal,integrity,ssrn.aura-filter
+ssrn.ai-policy,SSRN Electronic Journal,integrity,ssrn.ai-policy-reason
+ssrn.research-integrity,SSRN Electronic Journal,integrity,ssrn.ri-trusted
+ssrn.research-integrity,SSRN Electronic Journal,quality,ssrn.ri-trusted
+ssrn.published-papers,SSRN Electronic Journal,integrity,ssrn.pp-predatory
+ssrn.published-papers,SSRN Electronic Journal,quality,ssrn.pp-mission
+ssrn.non-english,SSRN Electronic Journal,capacity,ssrn.ne-volume
+ssrn.non-english,SSRN Electronic Journal,integrity,ssrn.ne-volume
+ssrn.submission-guidelines,SSRN Electronic Journal,capacity,ssrn.sg-no-reasons
+arxiv.cs-review,arXiv,capacity,arxiv.cs-review-reason
+arxiv.cs-review,arXiv,quality,arxiv.cs-review-valuable
+arxiv.english,arXiv,capacity,arxiv.english-moderators
+arxiv.english,arXiv,integrity,arxiv.english-transparency
+arxiv.english,arXiv,fairness,arxiv.english-transparency
+arxiv.english,arXiv,commons,arxiv.english-readership
+arxiv.endorsement-math,arXiv,capacity,arxiv.math-reason
+arxiv.endorsement-math,arXiv,quality,arxiv.math-reason
+arxiv.endorsement-math,arXiv,commons,arxiv.math-community
+arxiv.endorsement-all,arXiv,capacity,arxiv.endorsement-all-reason
+arxiv.endorsement-all,arXiv,quality,arxiv.endorsement-all-reason
+arxiv.endorsement-all,arXiv,commons,arxiv.endorsement-all-community
+arxiv.annual-report,arXiv,integrity,arxiv.report-policy-reasons
+arxiv.annual-report,arXiv,capacity,arxiv.report-policy-reasons
+arxiv.annual-report,arXiv,fairness,arxiv.report-policy-reasons
+arxiv.cap,arXiv,fairness,arxiv.cap-title
+arxiv.cap,arXiv,fairness,arxiv.cap-reason
+arxiv.cap,arXiv,capacity,arxiv.cap-reason
+arxiv.cap,arXiv,commons,arxiv.cap-everyone
+arxiv.cs-ban,arXiv,integrity,arxiv.ban-reason
+osf.moderation-policies,OSF Preprints,commons,osf.opening-up
+zenodo.genai-policy,Zenodo,integrity,zenodo.authorship-integrity
+zenodo.genai-policy,Zenodo,commons,zenodo.open-as-possible
+elsevier.ai-policy,Elsevier BV,integrity,elsevier.journals-transparency
+elsevier.books-ai-policy,Elsevier BV,integrity,elsevier.books-transparency
+elsevier.check-integrity,Elsevier BV,integrity,elsevier.ci-protect
+elsevier.check-integrity,Elsevier BV,capacity,elsevier.ci-pressures
+springer-nature.ai-tools,Springer Nature,capacity,springernature.tools-growth
+springer-nature.ai-tools,Springer Nature,quality,springernature.tools-growth
+springer-nature.ai-tools,Springer Nature,integrity,springernature.tools-growth
+springer-nature.ai-policy,Springer Nature,integrity,springernature.policy-transparent
+springer-nature.deepmind-review,Springer Nature,quality,springernature.deepmind-safeguarding
+springer-nature.deepmind-review,Springer Nature,integrity,springernature.deepmind-safeguarding
+springer-nature.deepmind-review,Springer Nature,capacity,springernature.deepmind-volume
+springer-nature.integrity-heart,Springer Nature,integrity,springer-nature.heart-record
+springer-nature.integrity-heart,Springer Nature,quality,springer-nature.heart-quality
+ieee.publishing-ethics,Institute of Electrical and Electronics Engineers,integrity,ieee.misconduct-allegations
+wiley.research-ai-guidelines,Wiley,integrity,wiley.release-record
+wiley.ethics-guidelines,Wiley,integrity,wiley.maintain-integrity
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,quality,mdpi.ensure-quality
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,integrity,mdpi.ensure-quality
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,capacity,mdpi.rising-number
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,integrity,mdpi.rising-number
+wk.kli-ai-policy,Wolters Kluwer,quality,kli.inaccurate
+acs.signals,American Chemical Society,integrity,acs.signals-safeguard
+acs.investing-in-integrity,American Chemical Society,integrity,acs.most-trusted
+acs.investing-in-integrity,American Chemical Society,capacity,acs.expanding-teams
+acs.investing-in-integrity,American Chemical Society,fairness,acs.fairness-rigor
+acs.investing-in-integrity,American Chemical Society,quality,acs.fairness-rigor
+acs.ethical-guidelines,American Chemical Society,other,acs.reflect-landscape
+iclr.llm-response,ICLR,quality,iclr.low-quality-reviews
+iclr.llm-response,ICLR,integrity,iclr.ethics-violation
+iclr.detectors,ICLR,integrity,iclr.preserve-integrity
+iclr.detectors,ICLR,capacity,iclr.detectors-reason
+iclr.policies-2027,ICLR,quality,iclr.slop
+iclr.policies-2027,ICLR,integrity,iclr.circumvent
+iclr.policies-2027,ICLR,fairness,iclr.fair-reviewing
+iclr.pat,ICLR,fairness,iclr.pat-equally
+iclr.pat,ICLR,quality,iclr.pat-equally
+icml.peer-review-2026,ICML,capacity,icml.volume-burden
+icml.peer-review-2026,ICML,integrity,icml.accountability
+icml.peer-review-2026,ICML,quality,icml.quality-conference
+icml.peer-review-2026,ICML,other,icml.improve-reviewing
+icml.self-ranking,ICML,capacity,icml.target-efforts
+icml.pat,ICML,quality,icml.pat-quality
+icml.llm-review-violations,ICML,integrity,icml.hurt-integrity
+icml.peer-review-ethics,ICML,integrity,icml.ethical-conduct
+neurips.position-track-ai,NeurIPS,integrity,neurips.risk-integrity
+neurips.position-track-ai,NeurIPS,capacity,neurips.volume-noncompliant
+neurips.pat,NeurIPS,quality,neurips.pat-quality
+frontiers.tool,Frontiers,integrity,frontiers.aira-reason

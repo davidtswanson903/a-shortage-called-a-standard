@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468pt" height="410.4pt" viewBox="0 0 468 410.4" font-family="Helvetica, Arial, sans-serif">
+<rect width="468" height="410.4" fill="#ffffff"/>
+<line x1="172.92" y1="24" x2="172.92" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="193.85" y1="24" x2="193.85" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="214.77" y1="24" x2="214.77" y2="392.4" stroke="#737373" stroke-width="0.5"/>
+<line x1="235.69" y1="24" x2="235.69" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="256.62" y1="24" x2="256.62" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="277.54" y1="24" x2="277.54" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="298.46" y1="24" x2="298.46" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="319.38" y1="24" x2="319.38" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="340.31" y1="24" x2="340.31" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="361.23" y1="24" x2="361.23" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="382.15" y1="24" x2="382.15" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="403.08" y1="24" x2="403.08" y2="392.4" stroke="#cccccc" stroke-width="0.25"/>
+<line x1="149" y1="24" x2="149" y2="392.4" stroke="#999999" stroke-width="0.4" stroke-dasharray="1.5 1.5"/>
+<line x1="426" y1="24" x2="426" y2="392.4" stroke="#999999" stroke-width="0.4" stroke-dasharray="1.5 1.5"/>
+<text x="183.38" y="9" font-size="6" font-weight="bold" text-anchor="middle">2025</text>
+<text x="319.38" y="9" font-size="6" font-weight="bold" text-anchor="middle">2026</text>
+<text x="162.46" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Oct</text>
+<text x="183.38" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Nov</text>
+<text x="204.31" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Dec</text>
+<text x="225.23" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Jan</text>
+<text x="246.15" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Feb</text>
+<text x="267.08" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Mar</text>
+<text x="288" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Apr</text>
+<text x="308.92" y="19" font-size="5.4" text-anchor="middle" fill="#404040">May</text>
+<text x="329.85" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Jun</text>
+<text x="350.77" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Jul</text>
+<text x="371.69" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Aug</text>
+<text x="392.62" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Sep</text>
+<text x="413.54" y="19" font-size="5.4" text-anchor="middle" fill="#404040">Oct</text>
+<text x="121" y="19" font-size="5.4" text-anchor="middle" fill="#404040">earlier</text>
+<text x="446" y="19" font-size="5.4" text-anchor="middle" fill="#404040">undated</text>
+<text x="4" y="37.56" font-size="7" font-weight="bold">arXiv</text>
+<text x="4" y="45.76" font-size="6.8" fill="#404040">computer science</text>
+<rect x="178.59" y="30.5" width="216.41" height="17.9" fill="#ffffff"/>
+<text x="180.59" y="37.56" font-size="6.8" fill="#737373">reads:</text>
+<text x="205.15" y="37.56" font-size="6.8">prior peer review</text>
+<text x="180.59" y="45.76" font-size="6.8" fill="#737373">reason:</text>
+<text x="205.15" y="45.76" font-size="6.8">the unmanageable influx of review articles and position papers</text>
+<circle cx="172.59" cy="36.08" r="2.6" fill="#000000"/>
+<text x="4" y="59.96" font-size="6.8" fill="#404040">mathematics</text>
+<rect x="206.26" y="52.9" width="230.4" height="17.9" fill="#ffffff"/>
+<text x="208.26" y="59.96" font-size="6.8" fill="#737373">reads:</text>
+<text x="232.83" y="59.96" font-size="6.8">prior accepted authorship in the subject or a personal endorsement</text>
+<text x="208.26" y="68.16" font-size="6.8" fill="#737373">reason:</text>
+<text x="232.83" y="68.16" font-size="6.8">the flood of low-quality, non-scientific submissions</text>
+<circle cx="200.26" cy="58.48" r="2.6" fill="#000000"/>
+<text x="4" y="82.36" font-size="6.8" fill="#404040">every section</text>
+<rect x="234.61" y="75.3" width="230.4" height="17.9" fill="#ffffff"/>
+<text x="236.61" y="82.36" font-size="6.8" fill="#737373">reads:</text>
+<text x="261.17" y="82.36" font-size="6.8">prior accepted authorship in the subject or a personal endorsement</text>
+<text x="236.61" y="90.56" font-size="6.8" fill="#737373">reason:</text>
+<text x="261.17" y="90.56" font-size="6.8">the flood of low-quality, non-scientific submissions</text>
+<circle cx="228.61" cy="80.88" r="2.6" fill="#000000"/>
+<rect x="249.54" y="97.7" width="194.88" height="26.1" fill="#ffffff"/>
+<text x="251.54" y="104.76" font-size="6.8" fill="#737373">reads:</text>
+<text x="276.11" y="104.76" font-size="6.8">a full English version</text>
+<text x="251.54" y="112.96" font-size="6.8" fill="#737373">reason:</text>
+<text x="276.11" y="112.96" font-size="6.8">to aid moderators, who are not fluent in every language</text>
+<text x="276.11" y="121.16" font-size="6.8">submitted, in their screening</text>
+<circle cx="243.54" cy="103.28" r="2.6" fill="#000000"/>
+<rect x="175.73" y="128.3" width="221.69" height="17.9" fill="#ffffff"/>
+<text x="177.73" y="135.36" font-size="6.8" fill="#737373">reads:</text>
+<text x="202.29" y="135.36" font-size="6.8">it counts papers; it does not read them</text>
+<text x="177.73" y="143.56" font-size="6.8" fill="#737373">reason:</text>
+<text x="202.29" y="143.56" font-size="6.8">to distribute volunteer moderators' time equitably across authors</text>
+<circle cx="403.41" cy="133.88" r="2.6" fill="#000000"/>
+<line x1="4" y1="148.2" x2="464" y2="148.2" stroke="#bfbfbf" stroke-width="0.3"/>
+<text x="4" y="157.76" font-size="7" font-weight="bold">SocArXiv</text>
+<rect x="197.41" y="150.7" width="137.41" height="17.9" fill="#ffffff"/>
+<text x="199.41" y="157.76" font-size="6.8" fill="#737373">reads:</text>
+<text x="223.97" y="157.76" font-size="6.8">a paper's topic rather than its claims</text>
+<text x="199.41" y="165.96" font-size="6.8" fill="#737373">reason:</text>
+<text x="223.97" y="165.96" font-size="6.8">to ease pressure on its moderators</text>
+<circle cx="191.41" cy="156.28" r="2.6" fill="#000000"/>
+<rect x="268.35" y="173.1" width="197.13" height="26.1" fill="#ffffff"/>
+<text x="270.35" y="180.16" font-size="6.8" fill="#737373">reads:</text>
+<text x="294.92" y="180.16" font-size="6.8" fill="#737373">(none recorded)</text>
+<text x="270.35" y="188.36" font-size="6.8" fill="#737373">reason:</text>
+<text x="294.92" y="188.36" font-size="6.8">to protect the commons without spending too much time</text>
+<text x="294.92" y="196.56" font-size="6.8">on each paper</text>
+<circle cx="262.35" cy="178.68" r="2.6" fill="#000000"/>
+<line x1="4" y1="201.2" x2="464" y2="201.2" stroke="#bfbfbf" stroke-width="0.3"/>
+<text x="4" y="210.76" font-size="7" font-weight="bold">journals</text>
+<rect x="146" y="203.7" width="76.94" height="17.9" fill="#ffffff"/>
+<text x="148" y="210.76" font-size="6.8" fill="#737373">reads:</text>
+<text x="172.57" y="210.76" font-size="6.8">provenance</text>
+<text x="148" y="218.96" font-size="6.8" fill="#737373">reason:</text>
+<text x="172.57" y="218.96" font-size="6.8" fill="#737373">(none recorded)</text>
+<rect x="136" y="207.28" width="8" height="4" fill="#000000"/>
+<text x="133" y="211.28" font-size="6" text-anchor="end">Jan 2025</text>
+<line x1="4" y1="223.6" x2="464" y2="223.6" stroke="#bfbfbf" stroke-width="0.3"/>
+<text x="4" y="233.16" font-size="7" font-weight="bold">journals and venues</text>
+<rect x="329.04" y="226.1" width="110.96" height="17.9" fill="#ffffff"/>
+<text x="331.04" y="233.16" font-size="6.8" fill="#737373">reads:</text>
+<text x="355.61" y="233.16" font-size="6.8">the predictability of wording</text>
+<text x="331.04" y="241.36" font-size="6.8" fill="#737373">reason:</text>
+<text x="355.61" y="241.36" font-size="6.8" fill="#737373">(none recorded)</text>
+<circle cx="446" cy="231.68" r="2.6" fill="#000000"/>
+<line x1="4" y1="246" x2="464" y2="246" stroke="#bfbfbf" stroke-width="0.3"/>
+<text x="4" y="255.56" font-size="7" font-weight="bold">journals' desks</text>
+<rect x="238.7" y="248.5" width="201.3" height="17.9" fill="#ffffff"/>
+<text x="240.7" y="255.56" font-size="6.8" fill="#737373">reads:</text>
+<text x="265.27" y="255.56" font-size="6.8">a reading of minutes: topic against scope, form, language</text>
+<text x="240.7" y="263.76" font-size="6.8" fill="#737373">reason:</text>
+<text x="265.27" y="263.76" font-size="6.8">to conserve reviewers' time and good will</text>
+<circle cx="446" cy="254.08" r="2.6" fill="#000000"/>
+<line x1="4" y1="268.4" x2="464" y2="268.4" stroke="#bfbfbf" stroke-width="0.3"/>
+<text x="4" y="277.96" font-size="7" font-weight="bold">one publisher (Elsevier)</text>
+<rect x="146" y="270.9" width="117.77" height="17.9" fill="#ffffff"/>
+<text x="148" y="277.96" font-size="6.8" fill="#737373">reads:</text>
+<text x="172.57" y="277.96" font-size="6.8" fill="#737373">(none recorded)</text>
+<text x="148" y="286.16" font-size="6.8" fill="#737373">reason:</text>
+<text x="172.57" y="286.16" font-size="6.8">to help authors and save time</text>
+<circle cx="140" cy="276.48" r="2.6" fill="#000000"/>
+<text x="133" y="278.48" font-size="6" text-anchor="end">29 Oct 2024</text>
+<line x1="4" y1="294.8" x2="464" y2="294.8" stroke="#000000" stroke-width="0.6"/>
+<text x="4" y="304.8" font-size="7" font-weight="bold">Partial counter-cases</text>
+<text x="4" y="318.36" font-size="7" font-weight="bold">arXiv</text>
+<text x="4" y="326.56" font-size="6.8" fill="#404040">computer science</text>
+<rect x="100.85" y="311.3" width="202.07" height="26.1" fill="#ffffff"/>
+<text x="102.85" y="318.36" font-size="6.8" fill="#737373">reads:</text>
+<text x="127.42" y="318.36" font-size="6.8">a defect in the content, found by its cheapest tells</text>
+<text x="102.85" y="326.56" font-size="6.8" fill="#737373">reason:</text>
+<text x="127.42" y="326.56" font-size="6.8">unchecked generation means nothing in the paper can be</text>
+<text x="127.42" y="334.76" font-size="6.8">trusted</text>
+<rect x="299.26" y="314.88" width="19.32" height="4" fill="#ffffff" stroke="#000000" stroke-width="0.8"/>
+<line x1="4" y1="339.4" x2="464" y2="339.4" stroke="#bfbfbf" stroke-width="0.3"/>
+<text x="4" y="348.96" font-size="7" font-weight="bold">ICLR 2026</text>
+<rect x="283.2" y="341.9" width="176.73" height="26.1" fill="#ffffff"/>
+<text x="285.2" y="348.96" font-size="6.8" fill="#737373">reads:</text>
+<text x="309.77" y="348.96" font-size="6.8">the predictability of wording</text>
+<text x="285.2" y="357.16" font-size="6.8" fill="#737373">reason:</text>
+<text x="309.77" y="357.16" font-size="6.8">the scale of reviews, over 75,000, beyond human</text>
+<text x="309.77" y="365.36" font-size="6.8">judgement alone</text>
+<polygon points="277.2,344.08 280.6,347.48 277.2,350.88 273.8,347.48" fill="#ffffff" stroke="#000000" stroke-width="0.8"/>
+<line x1="4" y1="370" x2="464" y2="370" stroke="#bfbfbf" stroke-width="0.3"/>
+<text x="4" y="379.56" font-size="7" font-weight="bold">Frontiers</text>
+<rect x="146" y="372.5" width="198.27" height="17.9" fill="#ffffff"/>
+<text x="148" y="379.56" font-size="6.8" fill="#737373">reads:</text>
+<text x="172.57" y="379.56" font-size="6.8">claims or provenance, undecided</text>
+<text x="148" y="387.76" font-size="6.8" fill="#737373">reason:</text>
+<text x="172.57" y="387.76" font-size="6.8">a multilayered defense against organized research fraud</text>
+<polygon points="140,374.68 143.4,378.08 140,381.48 136.6,378.08" fill="#ffffff" stroke="#000000" stroke-width="0.8"/>
+<text x="133" y="380.08" font-size="6" text-anchor="end">7 Jul 2025</text>
+<line x1="4" y1="395.4" x2="464" y2="395.4" stroke="#000000" stroke-width="0.6"/>
+<circle cx="7" cy="402.2" r="2.6" fill="#000000"/>
+<text x="14" y="404.4" font-size="6.8">a policy dated to a day</text>
+<rect x="95.04" y="400.2" width="8" height="4" fill="#000000"/>
+<text x="106.04" y="404.4" font-size="6.8">to a month</text>
+<polygon points="155.17,398.8 158.57,402.2 155.17,405.6 151.77,402.2" fill="#ffffff" stroke="#000000" stroke-width="0.8"/>
+<text x="162.17" y="404.4" font-size="6.8">a partial counter-case, to a day</text>
+<rect x="268.53" y="400.2" width="8" height="4" fill="#ffffff" stroke="#000000" stroke-width="0.8"/>
+<text x="279.53" y="404.4" font-size="6.8">to a month</text>
+</svg>

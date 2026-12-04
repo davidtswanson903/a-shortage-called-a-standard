@@ -1,0 +1,295 @@
+response,venue,row,code,quotation
+ssrn.aura,SSRN Electronic Journal,1,neither,ssrn.aura-filter
+ssrn.aura,SSRN Electronic Journal,2,silent,
+ssrn.aura,SSRN Electronic Journal,3,silent,
+ssrn.aura,SSRN Electronic Journal,4,neither,ssrn.aura-filter
+ssrn.aura,SSRN Electronic Journal,5,silent,
+ssrn.aura,SSRN Electronic Journal,6,silent,
+ssrn.aura,SSRN Electronic Journal,7,capacity,ssrn.aura-strained
+ssrn.ai-policy,SSRN Electronic Journal,1,capacity,ssrn.genai-disclose
+ssrn.ai-policy,SSRN Electronic Journal,2,integrity,ssrn.genai-all-content
+ssrn.ai-policy,SSRN Electronic Journal,3,silent,
+ssrn.ai-policy,SSRN Electronic Journal,4,capacity,ssrn.genai-responsible
+ssrn.ai-policy,SSRN Electronic Journal,5,neither,ssrn.genai-all-content
+ssrn.ai-policy,SSRN Electronic Journal,6,silent,
+ssrn.ai-policy,SSRN Electronic Journal,7,silent,
+ssrn.research-integrity,SSRN Electronic Journal,1,integrity,ssrn.ri-team
+ssrn.research-integrity,SSRN Electronic Journal,2,integrity,ssrn.ri-team
+ssrn.research-integrity,SSRN Electronic Journal,3,integrity,ssrn.ri-team
+ssrn.research-integrity,SSRN Electronic Journal,4,integrity,ssrn.ri-team
+ssrn.research-integrity,SSRN Electronic Journal,5,neither,ssrn.ri-team
+ssrn.research-integrity,SSRN Electronic Journal,6,capacity,ssrn.ri-no-feedback
+ssrn.research-integrity,SSRN Electronic Journal,7,integrity,ssrn.ri-implemented
+ssrn.published-papers,SSRN Electronic Journal,1,capacity,ssrn.pp-rule
+ssrn.published-papers,SSRN Electronic Journal,2,neither,ssrn.pp-rule
+ssrn.published-papers,SSRN Electronic Journal,3,neither,ssrn.pp-other-fields
+ssrn.published-papers,SSRN Electronic Journal,4,capacity,ssrn.pp-rule
+ssrn.published-papers,SSRN Electronic Journal,5,capacity,ssrn.pp-rule
+ssrn.published-papers,SSRN Electronic Journal,6,silent,
+ssrn.published-papers,SSRN Electronic Journal,7,capacity,ssrn.pp-focus
+ssrn.non-english,SSRN Electronic Journal,1,capacity,ssrn.ne-volume
+ssrn.non-english,SSRN Electronic Journal,2,capacity,ssrn.ne-volume
+ssrn.non-english,SSRN Electronic Journal,3,integrity,ssrn.ne-no-longer
+ssrn.non-english,SSRN Electronic Journal,4,capacity,ssrn.ne-no-longer
+ssrn.non-english,SSRN Electronic Journal,5,capacity,ssrn.ne-volume
+ssrn.non-english,SSRN Electronic Journal,6,silent,
+ssrn.non-english,SSRN Electronic Journal,7,capacity,ssrn.ne-resources
+ssrn.submission-guidelines,SSRN Electronic Journal,1,capacity,ssrn.sg-ai-volume
+ssrn.submission-guidelines,SSRN Electronic Journal,2,integrity,ssrn.sg-account
+ssrn.submission-guidelines,SSRN Electronic Journal,3,capacity,ssrn.sg-affiliations
+ssrn.submission-guidelines,SSRN Electronic Journal,4,capacity,ssrn.sg-ai-volume
+ssrn.submission-guidelines,SSRN Electronic Journal,5,neither,ssrn.sg-ai-volume
+ssrn.submission-guidelines,SSRN Electronic Journal,6,capacity,ssrn.sg-no-reasons
+ssrn.submission-guidelines,SSRN Electronic Journal,7,capacity,ssrn.sg-batch
+arxiv.cs-review,arXiv,1,capacity,arxiv.cs-review-rule
+arxiv.cs-review,arXiv,2,capacity,arxiv.cs-review-reason
+arxiv.cs-review,arXiv,3,capacity,arxiv.cs-review-rule
+arxiv.cs-review,arXiv,4,capacity,arxiv.cs-review-rejected
+arxiv.cs-review,arXiv,5,neither,arxiv.cs-review-rule
+arxiv.cs-review,arXiv,6,silent,
+arxiv.cs-review,arXiv,7,capacity,arxiv.cs-review-reason
+arxiv.english,arXiv,1,capacity,arxiv.english-moderators
+arxiv.english,arXiv,2,silent,
+arxiv.english,arXiv,3,silent,
+arxiv.english,arXiv,4,silent,
+arxiv.english,arXiv,5,silent,
+arxiv.english,arXiv,6,silent,
+arxiv.english,arXiv,7,capacity,arxiv.english-moderators
+arxiv.endorsement-math,arXiv,1,capacity,arxiv.math-new-submitters
+arxiv.endorsement-math,arXiv,2,capacity,arxiv.math-reason
+arxiv.endorsement-math,arXiv,3,capacity,arxiv.math-new-submitters
+arxiv.endorsement-math,arXiv,4,silent,
+arxiv.endorsement-math,arXiv,5,capacity,arxiv.math-new-submitters
+arxiv.endorsement-math,arXiv,6,silent,
+arxiv.endorsement-math,arXiv,7,capacity,arxiv.math-reason
+arxiv.endorsement-all,arXiv,1,capacity,arxiv.endorsement-all-rule
+arxiv.endorsement-all,arXiv,2,silent,
+arxiv.endorsement-all,arXiv,3,capacity,arxiv.endorsement-new-path
+arxiv.endorsement-all,arXiv,4,silent,
+arxiv.endorsement-all,arXiv,5,capacity,arxiv.endorsement-new-path
+arxiv.endorsement-all,arXiv,6,silent,
+arxiv.endorsement-all,arXiv,7,capacity,arxiv.endorsement-all-reason
+arxiv.annual-report,arXiv,1,silent,
+arxiv.annual-report,arXiv,2,silent,
+arxiv.annual-report,arXiv,3,silent,
+arxiv.annual-report,arXiv,4,silent,
+arxiv.annual-report,arXiv,5,silent,
+arxiv.annual-report,arXiv,6,silent,
+arxiv.annual-report,arXiv,7,integrity,arxiv.report-moderators
+arxiv.cap,arXiv,1,capacity,arxiv.cap-all-submitters
+arxiv.cap,arXiv,2,integrity,arxiv.cap-all-submitters
+arxiv.cap,arXiv,3,integrity,arxiv.cap-all-submitters
+arxiv.cap,arXiv,4,silent,
+arxiv.cap,arXiv,5,neither,arxiv.cap-all-submitters
+arxiv.cap,arXiv,6,silent,
+arxiv.cap,arXiv,7,capacity,arxiv.cap-reason
+arxiv.cs-ban,arXiv,1,both,arxiv.cs-ban-evidence
+arxiv.cs-ban,arXiv,2,silent,
+arxiv.cs-ban,arXiv,3,silent,
+arxiv.cs-ban,arXiv,4,capacity,arxiv.cs-ban-report
+arxiv.cs-ban,arXiv,5,silent,
+arxiv.cs-ban,arXiv,6,silent,
+arxiv.cs-ban,arXiv,7,silent,
+osf.moderation-policies,OSF Preprints,1,capacity,osf.mod-not-appropriate
+osf.moderation-policies,OSF Preprints,2,integrity,osf.mod-not-appropriate
+osf.moderation-policies,OSF Preprints,3,integrity,osf.mod-pre-moderation
+osf.moderation-policies,OSF Preprints,4,capacity,osf.mod-pre-moderation
+osf.moderation-policies,OSF Preprints,5,neither,osf.mod-user-content
+osf.moderation-policies,OSF Preprints,6,integrity,osf.mod-reasoning
+osf.moderation-policies,OSF Preprints,7,capacity,osf.mod-not-appropriate
+zenodo.genai-policy,Zenodo,1,capacity,zenodo.gai-unsuitable
+zenodo.genai-policy,Zenodo,2,integrity,zenodo.gai-all-content
+zenodo.genai-policy,Zenodo,3,silent,
+zenodo.genai-policy,Zenodo,4,capacity,zenodo.gai-responsibility
+zenodo.genai-policy,Zenodo,5,neither,zenodo.gai-responsibility
+zenodo.genai-policy,Zenodo,6,silent,
+zenodo.genai-policy,Zenodo,7,capacity,zenodo.gai-unsuitable
+elsevier.ai-policy,Elsevier BV,1,capacity,elsevier.disclosure
+elsevier.ai-policy,Elsevier BV,2,integrity,elsevier.journals
+elsevier.ai-policy,Elsevier BV,3,both,elsevier.technical-checks
+elsevier.ai-policy,Elsevier BV,4,capacity,elsevier.accountable
+elsevier.ai-policy,Elsevier BV,5,integrity,elsevier.reviewers-upload
+elsevier.ai-policy,Elsevier BV,6,silent,
+elsevier.ai-policy,Elsevier BV,7,both,elsevier.integrity-checks
+elsevier.books-ai-policy,Elsevier BV,1,capacity,elsevier.books-disclosure
+elsevier.books-ai-policy,Elsevier BV,2,integrity,elsevier.books-authors
+elsevier.books-ai-policy,Elsevier BV,3,both,elsevier.books-image-forensics
+elsevier.books-ai-policy,Elsevier BV,4,capacity,elsevier.books-accountable
+elsevier.books-ai-policy,Elsevier BV,5,integrity,elsevier.books-reviewers-upload
+elsevier.books-ai-policy,Elsevier BV,6,silent,
+elsevier.books-ai-policy,Elsevier BV,7,both,elsevier.books-image-forensics
+elsevier.check-integrity,Elsevier BV,1,both,elsevier.ci-detect
+elsevier.check-integrity,Elsevier BV,2,neither,elsevier.ci-journals
+elsevier.check-integrity,Elsevier BV,3,both,elsevier.ci-flags
+elsevier.check-integrity,Elsevier BV,4,capacity,elsevier.ci-corrective
+elsevier.check-integrity,Elsevier BV,5,both,elsevier.ci-detect
+elsevier.check-integrity,Elsevier BV,6,silent,
+elsevier.check-integrity,Elsevier BV,7,capacity,elsevier.ci-editors-focus
+springer-nature.ai-tools,Springer Nature,1,integrity,sn.editor-evaluation
+springer-nature.ai-tools,Springer Nature,2,silent,
+springer-nature.ai-tools,Springer Nature,3,silent,
+springer-nature.ai-tools,Springer Nature,4,both,sn.tools-issues
+springer-nature.ai-tools,Springer Nature,5,silent,
+springer-nature.ai-tools,Springer Nature,6,silent,
+springer-nature.ai-tools,Springer Nature,7,integrity,sn.editor-evaluation
+springer-nature.ai-policy,Springer Nature,1,capacity,sn.policy-declarations
+springer-nature.ai-policy,Springer Nature,2,silent,
+springer-nature.ai-policy,Springer Nature,3,silent,
+springer-nature.ai-policy,Springer Nature,4,capacity,sn.policy-declarations
+springer-nature.ai-policy,Springer Nature,5,integrity,sn.policy-roles
+springer-nature.ai-policy,Springer Nature,6,silent,
+springer-nature.ai-policy,Springer Nature,7,silent,
+springer-nature.deepmind-review,Springer Nature,1,silent,
+springer-nature.deepmind-review,Springer Nature,2,silent,
+springer-nature.deepmind-review,Springer Nature,3,silent,
+springer-nature.deepmind-review,Springer Nature,4,silent,
+springer-nature.deepmind-review,Springer Nature,5,silent,
+springer-nature.deepmind-review,Springer Nature,6,silent,
+springer-nature.deepmind-review,Springer Nature,7,silent,
+springer-nature.integrity-heart,Springer Nature,1,capacity,springer-nature.heart-identities
+springer-nature.integrity-heart,Springer Nature,2,silent,
+springer-nature.integrity-heart,Springer Nature,3,capacity,springer-nature.heart-identities
+springer-nature.integrity-heart,Springer Nature,4,capacity,springer-nature.heart-retracted
+springer-nature.integrity-heart,Springer Nature,5,integrity,springer-nature.heart-identities
+springer-nature.integrity-heart,Springer Nature,6,silent,
+springer-nature.integrity-heart,Springer Nature,7,both,springer-nature.heart-funding
+ieee.publishing-ethics,Institute of Electrical and Electronics Engineers,1,integrity,ieee.ethics-investigations
+ieee.publishing-ethics,Institute of Electrical and Electronics Engineers,2,integrity,ieee.ethics-all-publications
+ieee.publishing-ethics,Institute of Electrical and Electronics Engineers,3,both,ieee.hub-all-periodicals
+ieee.publishing-ethics,Institute of Electrical and Electronics Engineers,4,integrity,ieee.ethics-investigations
+ieee.publishing-ethics,Institute of Electrical and Electronics Engineers,5,integrity,ieee.ethics-editors-reviewers
+ieee.publishing-ethics,Institute of Electrical and Electronics Engineers,6,silent,
+ieee.publishing-ethics,Institute of Electrical and Electronics Engineers,7,integrity,ieee.ethics-investigations
+wiley.research-ai-guidelines,Wiley,1,capacity,wiley.research-disclosure
+wiley.research-ai-guidelines,Wiley,2,integrity,wiley.research-journal-images
+wiley.research-ai-guidelines,Wiley,3,silent,
+wiley.research-ai-guidelines,Wiley,4,capacity,wiley.research-disclosure
+wiley.research-ai-guidelines,Wiley,5,integrity,wiley.research-roles
+wiley.research-ai-guidelines,Wiley,6,silent,
+wiley.research-ai-guidelines,Wiley,7,neither,wiley.research-no-automatic-rejection
+wiley.ethics-guidelines,Wiley,1,integrity,wiley.ethics-datasets
+wiley.ethics-guidelines,Wiley,2,integrity,wiley.ethics-disclose-journal
+wiley.ethics-guidelines,Wiley,3,both,wiley.ethics-similarity
+wiley.ethics-guidelines,Wiley,4,capacity,wiley.ethics-accountable
+wiley.ethics-guidelines,Wiley,5,integrity,wiley.ethics-editors-reviewers
+wiley.ethics-guidelines,Wiley,6,capacity,wiley.ethics-findings-not-shared
+wiley.ethics-guidelines,Wiley,7,integrity,wiley.ethics-datasets
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,1,both,mdpi.eth-signals
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,2,both,mdpi.lens-journals
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,3,both,mdpi.eth-at-submission
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,4,both,mdpi.eth-investigated
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,5,both,mdpi.eth-reviews
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,6,silent,
+mdpi.ethicality,Multidisciplinary Digital Publishing Institute,7,capacity,mdpi.eth-editor-time
+wk.kli-ai-policy,Wolters Kluwer,1,silent,
+wk.kli-ai-policy,Wolters Kluwer,2,integrity,kli.any-work
+wk.kli-ai-policy,Wolters Kluwer,3,silent,
+wk.kli-ai-policy,Wolters Kluwer,4,capacity,kli.responsible
+wk.kli-ai-policy,Wolters Kluwer,5,neither,kli.authors-solely
+wk.kli-ai-policy,Wolters Kluwer,6,silent,
+wk.kli-ai-policy,Wolters Kluwer,7,silent,
+acs.signals,American Chemical Society,1,silent,
+acs.signals,American Chemical Society,2,silent,
+acs.signals,American Chemical Society,3,silent,
+acs.signals,American Chemical Society,4,silent,
+acs.signals,American Chemical Society,5,silent,
+acs.signals,American Chemical Society,6,silent,
+acs.signals,American Chemical Society,7,silent,
+acs.investing-in-integrity,American Chemical Society,1,integrity,acs.data-help-desk
+acs.investing-in-integrity,American Chemical Society,2,both,acs.ithenticate
+acs.investing-in-integrity,American Chemical Society,3,both,acs.ithenticate
+acs.investing-in-integrity,American Chemical Society,4,integrity,acs.expanding-teams
+acs.investing-in-integrity,American Chemical Society,5,integrity,acs.authors-reviewers
+acs.investing-in-integrity,American Chemical Society,6,silent,
+acs.investing-in-integrity,American Chemical Society,7,integrity,acs.expanding-teams
+acs.ethical-guidelines,American Chemical Society,1,capacity,acs.guidelines-ai
+acs.ethical-guidelines,American Chemical Society,2,integrity,acs.guidelines-journals
+acs.ethical-guidelines,American Chemical Society,3,silent,
+acs.ethical-guidelines,American Chemical Society,4,neither,acs.guidelines-guidance
+acs.ethical-guidelines,American Chemical Society,5,integrity,acs.guidelines-roles
+acs.ethical-guidelines,American Chemical Society,6,silent,
+acs.ethical-guidelines,American Chemical Society,7,silent,
+iclr.llm-response,ICLR,1,integrity,iclr.relying-acs
+iclr.llm-response,ICLR,2,silent,
+iclr.llm-response,ICLR,3,silent,
+iclr.llm-response,ICLR,4,capacity,iclr.desk-reject-undisclosed
+iclr.llm-response,ICLR,5,integrity,iclr.reviewers-consequences
+iclr.llm-response,ICLR,6,silent,
+iclr.llm-response,ICLR,7,both,iclr.detection-triage
+iclr.detectors,ICLR,1,both,iclr.detectors-reviews
+iclr.detectors,ICLR,2,both,iclr.detectors-submissions
+iclr.detectors,ICLR,3,silent,
+iclr.detectors,ICLR,4,both,iclr.detectors-reviews
+iclr.detectors,ICLR,5,both,iclr.detectors-reviews
+iclr.detectors,ICLR,6,silent,
+iclr.detectors,ICLR,7,both,iclr.detectors-reason
+iclr.policies-2027,ICLR,1,capacity,iclr.limits-2027
+iclr.policies-2027,ICLR,2,integrity,iclr.limits-2027
+iclr.policies-2027,ICLR,3,capacity,iclr.limits-2027
+iclr.policies-2027,ICLR,4,silent,
+iclr.policies-2027,ICLR,5,capacity,iclr.limits-2027
+iclr.policies-2027,ICLR,6,silent,
+iclr.policies-2027,ICLR,7,capacity,iclr.limits-2027
+iclr.pat,ICLR,1,silent,
+iclr.pat,ICLR,2,silent,
+iclr.pat,ICLR,3,silent,
+iclr.pat,ICLR,4,silent,
+iclr.pat,ICLR,5,silent,
+iclr.pat,ICLR,6,silent,
+iclr.pat,ICLR,7,neither,iclr.pat-not-review
+icml.peer-review-2026,ICML,1,capacity,icml.prior-work
+icml.peer-review-2026,ICML,2,silent,
+icml.peer-review-2026,ICML,3,silent,
+icml.peer-review-2026,ICML,4,capacity,icml.cascading
+icml.peer-review-2026,ICML,5,neither,icml.group-leaders
+icml.peer-review-2026,ICML,6,silent,
+icml.peer-review-2026,ICML,7,capacity,icml.volume-burden
+icml.self-ranking,ICML,1,capacity,icml.self-ranking-rule
+icml.self-ranking,ICML,2,silent,
+icml.self-ranking,ICML,3,silent,
+icml.self-ranking,ICML,4,silent,
+icml.self-ranking,ICML,5,silent,
+icml.self-ranking,ICML,6,silent,
+icml.self-ranking,ICML,7,neither,icml.self-ranking-rule
+icml.pat,ICML,1,silent,
+icml.pat,ICML,2,silent,
+icml.pat,ICML,3,silent,
+icml.pat,ICML,4,silent,
+icml.pat,ICML,5,silent,
+icml.pat,ICML,6,silent,
+icml.pat,ICML,7,neither,icml.pat-not-review
+icml.llm-review-violations,ICML,1,capacity,icml.policy-a
+icml.llm-review-violations,ICML,2,silent,
+icml.llm-review-violations,ICML,3,silent,
+icml.llm-review-violations,ICML,4,capacity,icml.desk-rejected-reviewers
+icml.llm-review-violations,ICML,5,integrity,icml.desk-rejected-reviewers
+icml.llm-review-violations,ICML,6,silent,
+icml.llm-review-violations,ICML,7,both,icml.detected-reviews
+icml.peer-review-ethics,ICML,1,capacity,icml.ethics-ai-slop
+icml.peer-review-ethics,ICML,2,integrity,icml.ethics-who-follows
+icml.peer-review-ethics,ICML,3,silent,
+icml.peer-review-ethics,ICML,4,capacity,icml.ethics-sanctions
+icml.peer-review-ethics,ICML,5,integrity,icml.ethics-who-follows
+icml.peer-review-ethics,ICML,6,silent,
+icml.peer-review-ethics,ICML,7,capacity,icml.ethics-desk-reject-all
+neurips.position-track-ai,NeurIPS,1,capacity,neurips.human-written
+neurips.position-track-ai,NeurIPS,2,neither,neurips.human-written
+neurips.position-track-ai,NeurIPS,3,silent,
+neurips.position-track-ai,NeurIPS,4,capacity,neurips.desk-rejected
+neurips.position-track-ai,NeurIPS,5,neither,neurips.human-written
+neurips.position-track-ai,NeurIPS,6,silent,
+neurips.position-track-ai,NeurIPS,7,capacity,neurips.verify-cost
+neurips.pat,NeurIPS,1,silent,
+neurips.pat,NeurIPS,2,silent,
+neurips.pat,NeurIPS,3,capacity,neurips.pat-eligible
+neurips.pat,NeurIPS,4,silent,
+neurips.pat,NeurIPS,5,capacity,neurips.pat-eligible
+neurips.pat,NeurIPS,6,silent,
+neurips.pat,NeurIPS,7,neither,neurips.pat-voucher
+frontiers.tool,Frontiers,1,both,frontiers.aira-screening
+frontiers.tool,Frontiers,2,both,frontiers.aira-reason
+frontiers.tool,Frontiers,3,silent,
+frontiers.tool,Frontiers,4,both,frontiers.aira-screening
+frontiers.tool,Frontiers,5,silent,
+frontiers.tool,Frontiers,6,silent,
+frontiers.tool,Frontiers,7,both,frontiers.aira-screening

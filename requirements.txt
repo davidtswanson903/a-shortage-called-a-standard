@@ -1,0 +1,3 @@
+# The packages the notebook installs beside Python's standard library, each pinned to one version. pypdf reads a
+# PDF's text where a source's copy is a PDF; it is pure Python, with one wheel for every Python from 3.9.
+pypdf==7.2.0

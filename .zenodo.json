@@ -1,0 +1,256 @@
+{
+  "upload_type": "software",
+  "title": "A shortage called a standard: the dated record, quotation checks and counter-case search",
+  "creators": [
+    {
+      "name": "Swanson, David T.",
+      "orcid": "0009-0003-0580-6476"
+    }
+  ],
+  "description": "<p><strong>What it is.</strong> The reproducibility package for the paper \"A shortage called a standard: scholarly publishing's answer to AI-assisted submissions\": the dated record of the policies, every quotation and number the paper takes from a source with a check against an archived copy (or, for a quotation verified from a closed copy, a mark saying so), the counter-case search from its list of venues to the summary the paper reports, and a notebook that opens in Colab and reruns each check. It builds alone and depends on no other repository.</p>\n<p><strong>What it holds.</strong> The dated record, one row per policy, with what each rule reads, the reason the venue gave and the rows of the test it answers. Every quotation, number and attribution the paper takes from a source, with the source's sentence around it, its locator, a link to an archived copy and a hash of that copy, or, for a quotation verified from a closed copy, a mark saying so. Every sentence of the paper that cites a source, with the use it makes of it. The bibliography, each web source with its archived copy. Table 1, the test's seven rows with what integrity and capacity each predict and what is on record. The counter-case search: its list of venues with the criterion for each, its queries to OpenAlex and Crossref, the raw records returned with each abstract replaced by its hash, each result's screening with its reason, and each kept response coded on each row of the test.</p>\n<p><strong>Notebook.</strong> It runs top to bottom on a free Colab runtime; only the cells that read OpenAlex need a key, the reader's own, kept in Colab's secrets, and without one they say how to get it while the rest runs with no account. It loads the record and draws Figure 1, draws Table 1 with its numbers filled in from the quotations, and runs the match check on every quotation, number and attribution. It lists every sentence that cites each source beside its archived copy. It replays the search, sets out its screen rule by rule with the records each rule excluded, and computes the summary the paper reports. It shows every response's codes beside the words they rest on, with their check, and draws responses for a reader to code and compare with the paper's codes. It regenerates every output against the release's hashes, and traces any number or phrase in the paper, or every sentence that cites a source, to its row, source, locator, archived copy and check.</p>\n<p><strong>What it is not.</strong> It holds no manuscript source and no copy of anyone's page: each web source is a link to an archived copy with its hash, and each quotation is short, with the sentence around it.</p>\n<p><strong>Check.</strong> Open <code>rationed.ipynb</code> in Colab from the badge in the README, or run it locally after installing <code>requirements.txt</code>. The notebook prints the commit and the package versions, and its rebuild step compares each output with <code>out/hashes.txt</code>.</p>\n<p><strong>Relation.</strong> It supplements the paper, whose Data availability statement cites this archive, and each record carries the other's DOI in its related works.</p>",
+  "keywords": [
+    "reproducibility",
+    "Jupyter notebook",
+    "Google Colab",
+    "archived sources",
+    "Wayback Machine",
+    "quotation checking",
+    "citation checking",
+    "systematic search",
+    "OpenAlex",
+    "Crossref",
+    "arXiv",
+    "preprint moderation",
+    "desk rejection",
+    "generative AI",
+    "AI disclosure",
+    "research integrity",
+    "peer review"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24828356",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.02265",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1371/journal.pbio.3002184",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/S1049096521000482",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1086/700070",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0192119",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1162/rest_a_01367",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2210.04895",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2601.05574",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.17351/ests2023.3187",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3758/s13414-022-02506-2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.12688/f1000research.189360.2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0005738",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/orsc.2026.ed.v37.n3",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2095325",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1073/pnas.2526734123",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s11024-022-09484-7",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2608.10715",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s11948-016-9858-y",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1177/17470161251345499",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1073/pnas.2205779119",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10805-020-09389-8",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2608.11256",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1126/sciadv.adt3813",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.52202/075280-1195",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2304.02819",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2511.15872",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1177/0253717620965845",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1126/science.159.3810.56",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1086/226550",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/d41586-025-03506-6",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.17226/21896",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1177/0306312716642317",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2508.04024",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1073/pnas.1418218112",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1371/journal.pbio.3003152",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1177/09636625261450028",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41598-023-41032-5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.07713",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.33980",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.00359",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1177/0019793919875707",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2601.16909",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.14293/s2199-ssp-am26-01004",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "license": "mit",
+  "version": "0.1.0",
+  "language": "eng"
+}
